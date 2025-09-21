@@ -1,10 +1,11 @@
 ---
 '':
-  - type: TXT
+  - type: A
     values:
-      # Who has admin for this domain
-      - admin=patcon
-      # Used for 301 redirect service below
-      - 301 https://g0v.tw/intl/en/
-  - type: ALIAS
-    value: 301.ronny.tw.
+      - 185.199.108.153
+      - 185.199.109.153
+      - 185.199.110.153
+      - 185.199.111.153
+'www':
+  - type: CNAME
+    value: civictechto.github.io.
